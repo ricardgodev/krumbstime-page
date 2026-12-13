@@ -1,0 +1,7 @@
+---
+import Base from '../layouts/Base.astro';
+import { t } from '../data/i18n';
+---
+<Base lang="es" title="404 — KrumbsTime GDL" description={t.es.notFound} path="/404">
+  <main class="wrap hero"><h1>404</h1><p class="lead">{t.es.notFound} / {t.en.notFound}</p><a class="btn" href="/">{t.es.home}</a></main>
+</Base>

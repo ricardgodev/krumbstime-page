@@ -1,0 +1,74 @@
+---
+import Base from '../layouts/Base.astro';
+import { t, langs, INSTAGRAM, type Lang } from '../data/i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = t[lang];
+const path = langs.find((l) => l.code === lang)!.path;
+---
+<Base lang={lang} title={s.title} description={s.description} path={path}>
+  <header class="top wrap">
+    <a class="logo" href={path}>KrumbsTime <span>GDL</span></a>
+    <nav class="langs" aria-label="Language">
+      {langs.map((l) => (
+        <a href={l.path} hreflang={l.code} aria-current={l.code === lang ? 'page' : undefined}>{l.label}</a>
+      ))}
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <p class="badges">{s.badges.map((b) => <span>{b}</span>)}</p>
+      <h1>KrumbsTime <span>GDL</span></h1>
+      <p class="lead">{s.tagline}</p>
+      <a class="btn" href={INSTAGRAM} rel="noopener">{s.cta} →</a>
+    </section>
+
+    <section class="wrap" id="menu">
+      <h2>{s.menuTitle}</h2>
+      <ul class="menu">
+        {s.products.map((p) => (
+          <li><h3>{p.name}</h3><p>{p.desc}</p></li>
+        ))}
+      </ul>
+      <p class="note">{s.menuNote}</p>
+    </section>
+
+    <section class="wrap card seasonal">
+      <h2>{s.seasonalTitle}</h2>
+      <p>{s.seasonal}</p>
+    </section>
+
+    <section class="wrap">
+      <h2>{s.howTitle}</h2>
+      <ol class="steps">{s.steps.map((st) => <li>{st}</li>)}</ol>
+    </section>
+
+    <section class="wrap grid">
+      <div class="card">
+        <h2>{s.zoneTitle}</h2>
+        <p>{s.zone}</p>
+        <p class="ph" title={s.placeholder}>{s.zonesPlaceholder}</p>
+        <p>{s.pickup}</p>
+      </div>
+      <div class="card">
+        <h2>{s.payTitle}</h2>
+        <ul class="pay">{s.pay.map((p) => <li>{p}</li>)}</ul>
+      </div>
+    </section>
+
+    <section class="wrap card allergen">
+      <h2>{s.allergenTitle}</h2>
+      <p>{s.allergen} <span class="ph">{s.placeholder}</span></p>
+    </section>
+
+    <section class="wrap center">
+      <a class="btn" href={INSTAGRAM} rel="noopener">{s.cta} →</a>
+      <p class="note">@krumbstime.gdl</p>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>© {new Date().getFullYear()} KrumbsTime GDL · <a href="https://rkdlabs.dev">{s.footer}</a></p>
+  </footer>
+</Base>
