@@ -1,0 +1,21 @@
+---
+import Container from '../ui/Container.astro';
+import Card from '../ui/Card.astro';
+import type { Copy } from '../../data/i18n';
+interface Props { t: Copy }
+const { t } = Astro.props;
+---
+<section class="allergens" aria-labelledby="allergens-title">
+  <Container>
+    <Card>
+      <h2 id="allergens-title">{t.allergenTitle}</h2>
+      <p>{t.allergen}</p>
+    </Card>
+  </Container>
+</section>
+
+<style>
+  @layer components {
+    .allergens { margin-block: var(--space-7); }
+  }
+</style>

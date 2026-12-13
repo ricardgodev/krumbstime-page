@@ -1,0 +1,31 @@
+---
+import Container from '../ui/Container.astro';
+import Button from '../ui/Button.astro';
+import Chips from '../ui/Chips.astro';
+import LogoMark from '../ui/LogoMark.astro';
+import { site } from '../../data/site';
+import type { Copy } from '../../data/i18n';
+interface Props { t: Copy }
+const { t } = Astro.props;
+---
+<section class="hero" aria-labelledby="hero-title">
+  <Container class="center">
+    <LogoMark size={96} class="mark" />
+    <p class="slogan">{t.slogan}</p>
+    <Chips items={t.badges} pill />
+    <h1 id="hero-title">KrumbsTime <span>GDL</span></h1>
+    <p class="lead">{t.tagline}</p>
+    <Button href={site.instagram} external>{t.cta}</Button>
+  </Container>
+</section>
+
+<style>
+  @layer components {
+    .hero { padding-block: var(--space-6) var(--space-4); }
+    .hero :global(.mark) { margin: 0 auto var(--space-3); }
+    .slogan { font-family: var(--font-display-accent); font-style: italic; letter-spacing: 0.04em; color: var(--color-text-muted); margin-bottom: var(--space-4); }
+    h1 { font-size: var(--step-5); letter-spacing: -0.02em; margin: var(--space-3) 0; }
+    h1 span { color: var(--color-accent); }
+    .lead { font-size: var(--step-1); color: var(--color-text-muted); max-width: 34rem; margin: 0 auto var(--space-5); }
+  }
+</style>

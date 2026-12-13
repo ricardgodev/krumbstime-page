@@ -1,0 +1,21 @@
+---
+import Container from '../ui/Container.astro';
+import Button from '../ui/Button.astro';
+import { site } from '../../data/site';
+import type { Copy } from '../../data/i18n';
+interface Props { t: Copy }
+const { t } = Astro.props;
+---
+<section class="order" aria-label={t.cta}>
+  <Container class="center">
+    <Button href={site.instagram} external>{t.cta}</Button>
+    <p class="muted small handle">{site.instagramHandle}</p>
+  </Container>
+</section>
+
+<style>
+  @layer components {
+    .order { margin-block: var(--space-7); }
+    .handle { margin-top: var(--space-3); }
+  }
+</style>

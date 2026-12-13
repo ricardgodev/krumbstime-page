@@ -1,0 +1,31 @@
+import type { Copy } from './types';
+
+export const en: Copy = {
+  privacy: 'Privacy', terms: 'Ordering terms',
+  slogan: 'Time for something delicious', galleryTitle: 'From our kitchen', galleryNote: 'Real photos of past orders and seasonal specials.',
+  gallery: ['Pan de muerto', 'Basque cheesecake', 'Lavender pound cake', 'Coconut shortcake bar', 'Chocolate heart choux', 'Rosca de Reyes in several flavours'],
+  title: 'KrumbsTime GDL — Home-made bakery in Guadalajara',
+  description: 'Home-made cinnamon rolls, brownies, apple pie, strudel and coconut pie. Delivered in Guadalajara and Zapopan.',
+  tagline: 'Home-made baking, made with love and delivered to your door in Guadalajara and Zapopan.',
+  cta: 'Order on Instagram',
+  badges: ['Home-made', 'Delivery only', 'Orders 24/7'],
+  menuTitle: 'Menu', menuNote: 'Prices and sizes by direct message.',
+  products: [
+    { name: 'Cinnamon rolls', desc: 'Soft, fluffy and glazed.' },
+    { name: 'Brownies', desc: 'Rich chocolate, fudgy centre.' },
+    { name: 'Apple pie', desc: 'Flaky crust, cinnamon apples.' },
+    { name: 'Apple strudel', desc: 'Crisp layers, spiced filling.' },
+    { name: 'Coconut pie', desc: 'Creamy, with toasted coconut.' },
+  ],
+  seasonalTitle: 'Seasonal specials',
+  seasonal: 'For holidays and special dates we bake seasonal flavours. Follow us on Instagram to hear first.',
+  howTitle: 'How to order',
+  steps: ['Message us on Instagram with what you fancy.', 'We confirm price, date and meeting point.', 'Get your order and enjoy.'],
+  zoneTitle: 'Delivery area', zone: 'Guadalajara and Zapopan.',
+  pickup: 'No fixed pickup point: we agree on a delivery spot with you.',
+  payTitle: 'Payment', pay: ['Cash', 'Card', 'Bank transfer', 'PayPal'],
+  allergenTitle: 'Allergens',
+  allergen: 'Our products contain wheat (gluten), eggs and dairy, and are made in a kitchen that handles nuts. Ask us before ordering if you have any allergy.',
+  skip: 'Skip to content', langNav: 'Language',
+  footer: 'Site by RKD Labs', notFound: 'Page not found.', home: 'Back home',
+};

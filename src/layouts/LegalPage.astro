@@ -1,0 +1,50 @@
+---
+import Base from './Base.astro';
+import SiteHeader from '../components/sections/SiteHeader.astro';
+import SiteFooter from '../components/sections/SiteFooter.astro';
+import Container from '../components/ui/Container.astro';
+import { copy } from '../data/i18n';
+import { privacy, terms, UPDATED } from '../data/legal';
+
+interface Props { lang: 'es' | 'en'; kind: 'privacy' | 'terms' }
+const { lang, kind } = Astro.props;
+const doc = (kind === 'privacy' ? privacy : terms)[lang];
+const t = copy[lang];
+const home = lang === 'es' ? '/' : '/en/';
+const path = lang === 'es' ? `/${kind}/` : `/en/${kind}/`;
+const other = lang === 'es'
+  ? { href: `/en/${kind}/`, text: 'English', hreflang: 'en' as const }
+  : { href: `/${kind}/`, text: 'Español', hreflang: 'es' as const };
+const L = lang === 'es'
+  ? { updated: 'Última actualización', back: 'Volver al inicio' }
+  : { updated: 'Last updated', back: 'Back home' };
+---
+<Base lang={lang} title={`${doc.title} · KrumbsTime GDL`} description={doc.description} path={path}>
+  <SiteHeader lang={lang} home={home} label={t.langNav} switcher={other} />
+  <main id="main" tabindex="-1">
+    <Container narrow>
+      <article class="prose">
+        <h1>{doc.title}</h1>
+        <p class="muted small">{L.updated}: <time datetime="2026-12-13">{UPDATED[lang]}</time></p>
+        <p>{doc.intro}</p>
+        {doc.sections.map((s) => (
+          <section>
+            <h2>{s.h}</h2>
+            {s.p.map((text) => <p>{text}</p>)}
+          </section>
+        ))}
+        <p><a href={home}>← {L.back}</a></p>
+      </article>
+    </Container>
+  </main>
+  <SiteFooter lang={lang} t={t} />
+</Base>
+
+<style>
+  @layer components {
+    .prose { padding-block: var(--space-5) var(--space-6); }
+    .prose h1 { font-size: var(--step-3); margin-bottom: var(--space-1); }
+    .prose h2 { font-size: var(--step-1); margin: var(--space-6) 0 var(--space-2); }
+    .prose p + p, .prose > p { margin-top: var(--space-3); }
+  }
+</style>

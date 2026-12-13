@@ -1,0 +1,22 @@
+---
+interface Props { href: string; external?: boolean }
+const { href, external = false } = Astro.props;
+---
+<a class="button" href={href} rel={external ? 'noopener' : undefined}><slot /><span aria-hidden="true"> →</span></a>
+
+<style>
+  @layer components {
+    .button {
+      display: inline-block;
+      background: var(--color-accent-strong);
+      color: var(--color-on-accent);
+      padding: var(--space-3) var(--space-5);
+      border-radius: var(--radius-pill);
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: var(--shadow-cta);
+      transition: background-color 150ms ease, transform 150ms ease;
+    }
+    .button:hover { background: var(--color-accent-hover); color: var(--color-on-accent); transform: translateY(-1px); }
+  }
+</style>

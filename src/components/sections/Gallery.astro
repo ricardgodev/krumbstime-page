@@ -1,0 +1,39 @@
+---
+import { Picture } from 'astro:assets';
+import Section from '../ui/Section.astro';
+import { photos } from '../../data/photos';
+import type { Copy } from '../../data/i18n';
+interface Props { t: Copy }
+const { t } = Astro.props;
+---
+<Section id="galeria" title={t.galleryTitle}>
+  <ul class="gallery" role="list">
+    {photos.map((src, i) => (
+      <li>
+        <figure>
+          <Picture
+            src={src}
+            alt={t.gallery[i]}
+            formats={['avif', 'webp']}
+            widths={[320, 480, 640]}
+            sizes="(min-width: 60rem) 19rem, (min-width: 40rem) 30vw, 46vw"
+            loading="lazy"
+            decoding="async"
+          />
+          <figcaption>{t.gallery[i]}</figcaption>
+        </figure>
+      </li>
+    ))}
+  </ul>
+  <p class="muted small note">{t.galleryNote}</p>
+</Section>
+
+<style>
+  @layer components {
+    .gallery { display: grid; gap: var(--space-3); grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr)); }
+    figure { background: var(--color-surface-raised); border: 1px solid var(--color-border); border-radius: var(--radius-md); overflow: hidden; height: 100%; }
+    figure :global(img) { width: 100%; aspect-ratio: 1; object-fit: cover; }
+    figcaption { padding: var(--space-2) var(--space-3); font-size: var(--step--1); font-weight: 700; }
+    .note { margin-top: var(--space-3); }
+  }
+</style>

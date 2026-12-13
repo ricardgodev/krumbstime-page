@@ -1,0 +1,31 @@
+import type { Copy } from './types';
+
+export const es: Copy = {
+  privacy: 'Aviso de privacidad', terms: 'Términos de pedido',
+  slogan: 'Tiempo de algo delicioso', galleryTitle: 'De nuestra cocina', galleryNote: 'Fotos reales de pedidos y especiales de temporada.',
+  gallery: ['Pan de muerto', 'Tarta vasca', 'Pound cake de lavanda', 'Barra de coco', 'Choux de corazón con chocolate', 'Rosca de Reyes en varios sabores'],
+  title: 'KrumbsTime GDL — Repostería casera en Guadalajara',
+  description: 'Rollos de canela, brownies, pay de manzana, strudel y pay de coco hechos en casa. Entrega a domicilio en Guadalajara y Zapopan.',
+  tagline: 'Repostería casera, horneada con cariño y entregada a tu puerta en Guadalajara y Zapopan.',
+  cta: 'Pide por Instagram',
+  badges: ['Hecho en casa', 'Solo entrega a domicilio', 'Pedidos 24/7'],
+  menuTitle: 'Menú', menuNote: 'Precios y tamaños por mensaje directo.',
+  products: [
+    { name: 'Rollos de canela', desc: 'Suaves, esponjosos y con glaseado.' },
+    { name: 'Brownies', desc: 'Chocolate intenso, centro húmedo.' },
+    { name: 'Pay de manzana', desc: 'Masa hojaldrada y manzana con canela.' },
+    { name: 'Strudel de manzana', desc: 'Capas crujientes y relleno especiado.' },
+    { name: 'Pay de coco', desc: 'Cremoso, con coco tostado.' },
+  ],
+  seasonalTitle: 'Especiales de temporada',
+  seasonal: 'En fechas especiales y días festivos preparamos sabores de temporada. Síguenos en Instagram para enterarte.',
+  howTitle: 'Cómo pedir',
+  steps: ['Escríbenos por Instagram con lo que se te antoja.', 'Te confirmamos precio, fecha y punto de entrega.', 'Recibe tu pedido y disfruta.'],
+  zoneTitle: 'Zona de entrega', zone: 'Guadalajara y Zapopan.',
+  pickup: 'Sin punto fijo de recogida: acordamos un punto de entrega contigo.',
+  payTitle: 'Formas de pago', pay: ['Efectivo', 'Tarjeta', 'Transferencia', 'PayPal'],
+  allergenTitle: 'Alérgenos',
+  allergen: 'Nuestros productos contienen trigo (gluten), huevo y lácteos, y se preparan en una cocina donde se manejan nueces. Pregúntanos antes de pedir si tienes alguna alergia.',
+  skip: 'Saltar al contenido', langNav: 'Idioma',
+  footer: 'Sitio por RKD Labs', notFound: 'Página no encontrada.', home: 'Volver al inicio',
+};

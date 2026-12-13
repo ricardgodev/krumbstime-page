@@ -1,0 +1,22 @@
+---
+import Section from '../ui/Section.astro';
+import Card from '../ui/Card.astro';
+import type { Copy } from '../../data/i18n';
+interface Props { t: Copy }
+const { t } = Astro.props;
+---
+<Section id="menu" title={t.menuTitle}>
+  <ul class="menu" role="list">
+    {t.products.map((p) => (
+      <Card as="li"><h3>{p.name}</h3><p class="muted">{p.desc}</p></Card>
+    ))}
+  </ul>
+  <p class="muted small note">{t.menuNote}</p>
+</Section>
+
+<style>
+  @layer components {
+    .menu { display: grid; gap: var(--space-3); grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+    .note { margin-top: var(--space-3); }
+  }
+</style>

@@ -1,0 +1,30 @@
+---
+import Container from '../ui/Container.astro';
+import Card from '../ui/Card.astro';
+import Chips from '../ui/Chips.astro';
+import { site } from '../../data/site';
+import type { Copy } from '../../data/i18n';
+interface Props { t: Copy }
+const { t } = Astro.props;
+---
+<section class="delivery" aria-label={`${t.zoneTitle} · ${t.payTitle}`}>
+  <Container class="grid">
+    <Card>
+      <h2>{t.zoneTitle}</h2>
+      <p>{t.zone}</p>
+      <Chips items={site.zones} label={t.zoneTitle} />
+      <p>{t.pickup}</p>
+    </Card>
+    <Card>
+      <h2>{t.payTitle}</h2>
+      <Chips items={t.pay} label={t.payTitle} />
+    </Card>
+  </Container>
+</section>
+
+<style>
+  @layer components {
+    .delivery { margin-block: var(--space-7); }
+    .delivery :global(.grid) { display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); }
+  }
+</style>

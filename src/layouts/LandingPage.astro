@@ -1,0 +1,34 @@
+---
+import Base from './Base.astro';
+import SiteHeader from '../components/sections/SiteHeader.astro';
+import Hero from '../components/sections/Hero.astro';
+import Menu from '../components/sections/Menu.astro';
+import Gallery from '../components/sections/Gallery.astro';
+import Seasonal from '../components/sections/Seasonal.astro';
+import HowToOrder from '../components/sections/HowToOrder.astro';
+import DeliveryPayment from '../components/sections/DeliveryPayment.astro';
+import Allergens from '../components/sections/Allergens.astro';
+import OrderCta from '../components/sections/OrderCta.astro';
+import SiteFooter from '../components/sections/SiteFooter.astro';
+import { copy, langOf, type Lang } from '../data/i18n';
+import { bakeryJsonLd } from '../data/structured-data';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = copy[lang];
+const path = langOf(lang).path;
+---
+<Base lang={lang} title={t.title} description={t.description} path={path} alternates jsonLd={bakeryJsonLd(lang)}>
+  <SiteHeader lang={lang} home={path} label={t.langNav} />
+  <main id="main" tabindex="-1">
+    <Hero t={t} />
+    <Menu t={t} />
+    <Gallery t={t} />
+    <Seasonal t={t} />
+    <HowToOrder t={t} />
+    <DeliveryPayment t={t} />
+    <Allergens t={t} />
+    <OrderCta t={t} />
+  </main>
+  <SiteFooter lang={lang} t={t} />
+</Base>

@@ -1,0 +1,17 @@
+---
+import Section from '../ui/Section.astro';
+import type { Copy } from '../../data/i18n';
+interface Props { t: Copy }
+const { t } = Astro.props;
+---
+<Section id="pedir" title={t.howTitle}>
+  <ol class="steps">{t.steps.map((step) => <li>{step}</li>)}</ol>
+</Section>
+
+<style>
+  @layer components {
+    .steps { padding-inline-start: var(--space-5); }
+    .steps li + li { margin-top: var(--space-2); }
+    .steps li::marker { color: var(--color-accent-strong); font-weight: 700; }
+  }
+</style>

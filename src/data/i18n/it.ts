@@ -1,0 +1,31 @@
+import type { Copy } from './types';
+
+export const it: Copy = {
+  privacy: 'Privacy (EN)', terms: 'Termini (EN)',
+  slogan: 'È l’ora di qualcosa di delizioso', galleryTitle: 'Dalla nostra cucina', galleryNote: 'Foto reali di ordini e speciali di stagione.',
+  gallery: ['Pan de muerto', 'Cheesecake basca', 'Plumcake alla lavanda', 'Barretta al cocco', 'Bignè a cuore al cioccolato', 'Rosca de Reyes in vari gusti'],
+  title: 'KrumbsTime GDL — Pasticceria fatta in casa a Guadalajara',
+  description: 'Girelle alla cannella, brownie, torta di mele, strudel e torta al cocco fatti in casa. Consegna a Guadalajara e Zapopan.',
+  tagline: 'Pasticceria fatta in casa, preparata con amore e consegnata a domicilio a Guadalajara e Zapopan.',
+  cta: 'Ordina su Instagram',
+  badges: ['Fatto in casa', 'Solo consegna', 'Ordini 24/7'],
+  menuTitle: 'Menù', menuNote: 'Prezzi e formati via messaggio diretto.',
+  products: [
+    { name: 'Girelle alla cannella', desc: 'Soffici e glassate.' },
+    { name: 'Brownie', desc: 'Cioccolato intenso, cuore morbido.' },
+    { name: 'Torta di mele', desc: 'Pasta friabile, mele alla cannella.' },
+    { name: 'Strudel di mele', desc: 'Strati croccanti, ripieno speziato.' },
+    { name: 'Torta al cocco', desc: 'Cremosa, con cocco tostato.' },
+  ],
+  seasonalTitle: 'Speciali di stagione',
+  seasonal: 'Per le feste e le date speciali prepariamo gusti di stagione. Seguici su Instagram.',
+  howTitle: 'Come ordinare',
+  steps: ['Scrivici su Instagram.', 'Confermiamo prezzo, data e punto d’incontro.', 'Ricevi il tuo ordine e buon appetito.'],
+  zoneTitle: 'Zona di consegna', zone: 'Guadalajara e Zapopan.',
+  pickup: 'Nessun punto di ritiro fisso: concordiamo insieme un luogo di consegna.',
+  payTitle: 'Pagamento', pay: ['Contanti', 'Carta', 'Bonifico', 'PayPal'],
+  allergenTitle: 'Allergeni',
+  allergen: 'I nostri prodotti contengono grano (glutine), uova e latticini, e sono preparati in una cucina dove si usano frutta a guscio. Chiedici prima di ordinare se hai allergie.',
+  skip: 'Vai al contenuto', langNav: 'Lingua',
+  footer: 'Sito di RKD Labs', notFound: 'Pagina non trovata.', home: 'Torna alla home',
+};

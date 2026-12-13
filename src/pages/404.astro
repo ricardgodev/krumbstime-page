@@ -1,7 +1,26 @@
 ---
 import Base from '../layouts/Base.astro';
-import { t } from '../data/i18n';
+import Container from '../components/ui/Container.astro';
+import Button from '../components/ui/Button.astro';
+import { copy } from '../data/i18n';
+const { es, en } = copy;
 ---
-<Base lang="es" title="404 — KrumbsTime GDL" description={t.es.notFound} path="/404">
-  <main class="wrap hero"><h1>404</h1><p class="lead">{t.es.notFound} / {t.en.notFound}</p><a class="btn" href="/">{t.es.home}</a></main>
+<Base lang="es" title="404 · KrumbsTime GDL" description={es.notFound} path="/404">
+  <main id="main" tabindex="-1">
+    <Container class="center">
+      <div class="not-found">
+        <h1>404</h1>
+        <p class="muted">{es.notFound} <span lang="en">/ {en.notFound}</span></p>
+        <Button href="/">{es.home}</Button>
+      </div>
+    </Container>
+  </main>
 </Base>
+
+<style>
+  @layer components {
+    .not-found { padding-block: var(--space-7); }
+    .not-found h1 { font-size: var(--step-5); }
+    .not-found p { margin-block: var(--space-3) var(--space-5); }
+  }
+</style>

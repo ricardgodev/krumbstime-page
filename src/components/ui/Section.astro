@@ -1,0 +1,18 @@
+---
+import Container from './Container.astro';
+interface Props { id?: string; title?: string; class?: string }
+const { id, title, class: cls } = Astro.props;
+const headingId = id && title ? `${id}-title` : undefined;
+---
+<section id={id} class:list={['section', cls]} aria-labelledby={headingId}>
+  <Container>
+    {title && <h2 id={headingId}>{title}</h2>}
+    <slot />
+  </Container>
+</section>
+
+<style>
+  @layer components {
+    .section { margin-block: var(--space-7); }
+  }
+</style>

@@ -1,0 +1,31 @@
+import type { Copy } from './types';
+
+export const fr: Copy = {
+  privacy: 'Confidentialité (EN)', terms: 'Conditions (EN)',
+  slogan: 'L’heure de quelque chose de délicieux', galleryTitle: 'De notre cuisine', galleryNote: 'Vraies photos de commandes et de spécialités de saison.',
+  gallery: ['Pan de muerto', 'Cheesecake basque', 'Cake à la lavande', 'Barre à la noix de coco', 'Chou cœur au chocolat', 'Rosca de Reyes en plusieurs saveurs'],
+  title: 'KrumbsTime GDL — Pâtisserie maison à Guadalajara',
+  description: 'Roulés à la cannelle, brownies, tarte aux pommes, strudel et tarte à la noix de coco faits maison. Livraison à Guadalajara et Zapopan.',
+  tagline: 'Pâtisserie maison, faite avec amour et livrée chez vous à Guadalajara et Zapopan.',
+  cta: 'Commander sur Instagram',
+  badges: ['Fait maison', 'Livraison uniquement', 'Commandes 24h/24'],
+  menuTitle: 'Menu', menuNote: 'Prix et formats par message privé.',
+  products: [
+    { name: 'Roulés à la cannelle', desc: 'Moelleux, aériens et glacés.' },
+    { name: 'Brownies', desc: 'Chocolat intense, cœur fondant.' },
+    { name: 'Tarte aux pommes', desc: 'Pâte feuilletée, pommes à la cannelle.' },
+    { name: 'Strudel aux pommes', desc: 'Couches croustillantes, garniture épicée.' },
+    { name: 'Tarte à la noix de coco', desc: 'Crémeuse, noix de coco grillée.' },
+  ],
+  seasonalTitle: 'Spécialités de saison',
+  seasonal: 'Pour les fêtes et les dates spéciales, nous préparons des saveurs de saison. Suivez-nous sur Instagram.',
+  howTitle: 'Comment commander',
+  steps: ['Écrivez-nous sur Instagram.', 'Nous confirmons le prix, la date et le point de rencontre.', 'Recevez votre commande et régalez-vous.'],
+  zoneTitle: 'Zone de livraison', zone: 'Guadalajara et Zapopan.',
+  pickup: 'Pas de point de retrait fixe : nous convenons ensemble d’un lieu de livraison.',
+  payTitle: 'Paiement', pay: ['Espèces', 'Carte', 'Virement', 'PayPal'],
+  allergenTitle: 'Allergènes',
+  allergen: 'Nos produits contiennent du blé (gluten), des œufs et des produits laitiers, et sont préparés dans une cuisine où l’on manipule des fruits à coque. Demandez-nous avant de commander en cas d’allergie.',
+  skip: 'Aller au contenu', langNav: 'Langue',
+  footer: 'Site par RKD Labs', notFound: 'Page introuvable.', home: 'Retour à l’accueil',
+};
