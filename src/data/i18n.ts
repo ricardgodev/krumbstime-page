@@ -1,5 +1,7 @@
 export const INSTAGRAM = 'https://www.instagram.com/krumbstime.gdl';
 
+export const ZONES = ['Zapopan Centro', 'Providencia', 'Chapalita', 'Paseos del Sol', 'Las Fuentes', 'La Calma', 'El Cerro del Tesoro'];
+
 export type Lang = 'es' | 'en' | 'fr' | 'it';
 export const langs: { code: Lang; label: string; path: string }[] = [
   { code: 'es', label: 'ES', path: '/' },
@@ -15,7 +17,7 @@ type T = {
   products: { name: string; desc: string }[];
   seasonalTitle: string; seasonal: string;
   howTitle: string; steps: string[];
-  zoneTitle: string; zone: string; zonesPlaceholder: string; pickup: string;
+  zoneTitle: string; zone: string; pickup: string;
   payTitle: string; pay: string[];
   allergenTitle: string; allergen: string;
   placeholder: string; footer: string; notFound: string; home: string;
@@ -40,7 +42,7 @@ export const t: Record<Lang, T> = {
     seasonal: 'En fechas especiales y días festivos preparamos sabores de temporada. Síguenos en Instagram para enterarte.',
     howTitle: 'Cómo pedir',
     steps: ['Escríbenos por Instagram con lo que se te antoja.', 'Te confirmamos precio, fecha y punto de entrega.', 'Recibe tu pedido y disfruta.'],
-    zoneTitle: 'Zona de entrega', zone: 'Guadalajara y Zapopan.', zonesPlaceholder: 'Colonias / zonas por confirmar',
+    zoneTitle: 'Zona de entrega', zone: 'Guadalajara y Zapopan.',
     pickup: 'Sin punto fijo de recogida: acordamos un punto de entrega contigo.',
     payTitle: 'Formas de pago', pay: ['Efectivo', 'Tarjeta', 'Transferencia', 'PayPal'],
     allergenTitle: 'Alérgenos',
@@ -65,7 +67,7 @@ export const t: Record<Lang, T> = {
     seasonal: 'For holidays and special dates we bake seasonal flavours. Follow us on Instagram to hear first.',
     howTitle: 'How to order',
     steps: ['Message us on Instagram with what you fancy.', 'We confirm price, date and meeting point.', 'Get your order and enjoy.'],
-    zoneTitle: 'Delivery area', zone: 'Guadalajara and Zapopan.', zonesPlaceholder: 'Neighbourhoods / zones to be confirmed',
+    zoneTitle: 'Delivery area', zone: 'Guadalajara and Zapopan.',
     pickup: 'No fixed pickup point: we agree on a delivery spot with you.',
     payTitle: 'Payment', pay: ['Cash', 'Card', 'Bank transfer', 'PayPal'],
     allergenTitle: 'Allergens',
@@ -90,7 +92,7 @@ export const t: Record<Lang, T> = {
     seasonal: 'Pour les fêtes et les dates spéciales, nous préparons des saveurs de saison. Suivez-nous sur Instagram.',
     howTitle: 'Comment commander',
     steps: ['Écrivez-nous sur Instagram.', 'Nous confirmons le prix, la date et le point de rencontre.', 'Recevez votre commande et régalez-vous.'],
-    zoneTitle: 'Zone de livraison', zone: 'Guadalajara et Zapopan.', zonesPlaceholder: 'Quartiers / zones à confirmer',
+    zoneTitle: 'Zone de livraison', zone: 'Guadalajara et Zapopan.',
     pickup: 'Pas de point de retrait fixe : nous convenons ensemble d’un lieu de livraison.',
     payTitle: 'Paiement', pay: ['Espèces', 'Carte', 'Virement', 'PayPal'],
     allergenTitle: 'Allergènes',
@@ -115,7 +117,7 @@ export const t: Record<Lang, T> = {
     seasonal: 'Per le feste e le date speciali prepariamo gusti di stagione. Seguici su Instagram.',
     howTitle: 'Come ordinare',
     steps: ['Scrivici su Instagram.', 'Confermiamo prezzo, data e punto d’incontro.', 'Ricevi il tuo ordine e buon appetito.'],
-    zoneTitle: 'Zona di consegna', zone: 'Guadalajara e Zapopan.', zonesPlaceholder: 'Quartieri / zone da confermare',
+    zoneTitle: 'Zona di consegna', zone: 'Guadalajara e Zapopan.',
     pickup: 'Nessun punto di ritiro fisso: concordiamo insieme un luogo di consegna.',
     payTitle: 'Pagamento', pay: ['Contanti', 'Carta', 'Bonifico', 'PayPal'],
     allergenTitle: 'Allergeni',

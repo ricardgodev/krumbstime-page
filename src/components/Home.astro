@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { t, langs, INSTAGRAM, type Lang } from '../data/i18n';
+import { t, langs, INSTAGRAM, ZONES, type Lang } from '../data/i18n';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const s = t[lang];
@@ -48,7 +48,7 @@ const path = langs.find((l) => l.code === lang)!.path;
       <div class="card">
         <h2>{s.zoneTitle}</h2>
         <p>{s.zone}</p>
-        <p class="ph" title={s.placeholder}>{s.zonesPlaceholder}</p>
+        <ul class="pay">{ZONES.map((z) => <li>{z}</li>)}</ul>
         <p>{s.pickup}</p>
       </div>
       <div class="card">
