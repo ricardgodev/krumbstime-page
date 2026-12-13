@@ -41,7 +41,6 @@ h3 { margin: 0 0 .25rem; font-size: 1.1rem; }
 .pay { margin-bottom: .6rem; }
 .pay li { border: 1px solid var(--line); border-radius: .5rem; padding: .25rem .65rem; }
 .allergen { font-size: .95rem; }
-.ph { background: #fff3a8; border: 1px dashed #c9a400; border-radius: .3rem; padding: 0 .35rem; font-size: .85em; color: #6b5800; }
 .center { text-align: center; }
 .foot { border-top: 1px solid var(--line); padding-block: 1.5rem 2.5rem; color: var(--muted); font-size: .88rem; text-align: center; }
 .foot a { color: inherit; }
