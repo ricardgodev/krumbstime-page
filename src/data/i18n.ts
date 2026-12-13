@@ -23,11 +23,13 @@ type T = {
   payTitle: string; pay: string[];
   allergenTitle: string; allergen: string;
   slogan: string; galleryTitle: string; galleryNote: string; gallery: string[];
+  privacy: string; terms: string;
   placeholder: string; footer: string; notFound: string; home: string;
 };
 
 export const t: Record<Lang, T> = {
   es: {
+    privacy: 'Aviso de privacidad', terms: 'Términos de pedido',
     slogan: 'Tiempo de algo delicioso', galleryTitle: 'De nuestra cocina', galleryNote: 'Fotos reales de pedidos y especiales de temporada.',
     gallery: ['Pan de muerto', 'Tarta vasca', 'Pound cake de lavanda', 'Barra de coco', 'Choux de corazón con chocolate', 'Rosca de Reyes en varios sabores'],
     title: 'KrumbsTime GDL — Repostería casera en Guadalajara',
@@ -55,6 +57,7 @@ export const t: Record<Lang, T> = {
     placeholder: 'Texto provisional', footer: 'Sitio por RKD Labs', notFound: 'Página no encontrada.', home: 'Volver al inicio',
   },
   en: {
+    privacy: 'Privacy', terms: 'Ordering terms',
     slogan: 'Time for something delicious', galleryTitle: 'From our kitchen', galleryNote: 'Real photos of past orders and seasonal specials.',
     gallery: ['Pan de muerto', 'Basque cheesecake', 'Lavender pound cake', 'Coconut shortcake bar', 'Chocolate heart choux', 'Rosca de Reyes in several flavours'],
     title: 'KrumbsTime GDL — Home-made bakery in Guadalajara',
@@ -82,6 +85,7 @@ export const t: Record<Lang, T> = {
     placeholder: 'Placeholder text', footer: 'Site by RKD Labs', notFound: 'Page not found.', home: 'Back home',
   },
   fr: {
+    privacy: 'Confidentialité (EN)', terms: 'Conditions (EN)',
     slogan: 'L’heure de quelque chose de délicieux', galleryTitle: 'De notre cuisine', galleryNote: 'Vraies photos de commandes et de spécialités de saison.',
     gallery: ['Pan de muerto', 'Cheesecake basque', 'Cake à la lavande', 'Barre à la noix de coco', 'Chou cœur au chocolat', 'Rosca de Reyes en plusieurs saveurs'],
     title: 'KrumbsTime GDL — Pâtisserie maison à Guadalajara',
@@ -109,6 +113,7 @@ export const t: Record<Lang, T> = {
     placeholder: 'Texte provisoire', footer: 'Site par RKD Labs', notFound: 'Page introuvable.', home: 'Retour à l’accueil',
   },
   it: {
+    privacy: 'Privacy (EN)', terms: 'Termini (EN)',
     slogan: 'È l’ora di qualcosa di delizioso', galleryTitle: 'Dalla nostra cucina', galleryNote: 'Foto reali di ordini e speciali di stagione.',
     gallery: ['Pan de muerto', 'Cheesecake basca', 'Plumcake alla lavanda', 'Barretta al cocco', 'Bignè a cuore al cioccolato', 'Rosca de Reyes in vari gusti'],
     title: 'KrumbsTime GDL — Pasticceria fatta in casa a Guadalajara',

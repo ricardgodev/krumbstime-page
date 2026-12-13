@@ -1,8 +1,8 @@
 ---
 import '../styles/site.css';
 import { langs, type Lang } from '../data/i18n';
-interface Props { lang: Lang; title: string; description: string; path: string }
-const { lang, title, description, path } = Astro.props;
+interface Props { lang: Lang; title: string; description: string; path: string; alternates?: boolean }
+const { lang, title, description, path, alternates = true } = Astro.props;
 const site = 'https://krumbstime.rkdlabs.dev';
 ---
 <!doctype html>
@@ -14,8 +14,8 @@ const site = 'https://krumbstime.rkdlabs.dev';
     <meta name="description" content={description} />
     <meta name="theme-color" content="#f7ecdc" />
     <link rel="canonical" href={site + path} />
-    {langs.map((l) => <link rel="alternate" hreflang={l.code} href={site + l.path} />)}
-    <link rel="alternate" hreflang="x-default" href={site + '/'} />
+    {alternates && langs.map((l) => <link rel="alternate" hreflang={l.code} href={site + l.path} />)}
+    {alternates && <link rel="alternate" hreflang="x-default" href={site + '/'} />}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />

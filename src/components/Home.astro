@@ -81,6 +81,7 @@ const path = langs.find((l) => l.code === lang)!.path;
   </main>
 
   <footer class="wrap foot">
+    <p><a href={lang === 'es' ? '/privacy/' : '/en/privacy/'}>{s.privacy}</a> · <a href={lang === 'es' ? '/terms/' : '/en/terms/'}>{s.terms}</a></p>
     <p>© {new Date().getFullYear()} KrumbsTime GDL · <a href="https://rkdlabs.dev">{s.footer}</a></p>
   </footer>
 </Base>
