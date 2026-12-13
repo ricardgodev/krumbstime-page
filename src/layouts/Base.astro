@@ -21,6 +21,13 @@ const site = 'https://krumbstime.rkdlabs.dev';
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
     <meta property="og:url" content={site + path} />
+    <meta property="og:site_name" content="KrumbsTime GDL" />
+    <meta property="og:locale" content={{ es: 'es_MX', en: 'en_US', fr: 'fr_FR', it: 'it_IT' }[lang]} />
+    <meta property="og:image" content={site + '/og.jpg'} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="KrumbsTime GDL — repostería casera en Guadalajara y Zapopan" />
+    <meta name="twitter:card" content="summary_large_image" />
   </head>
   <body>
     <slot />

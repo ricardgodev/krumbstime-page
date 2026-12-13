@@ -21,3 +21,5 @@ Disallow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://krumbstime.rkdlabs.dev/sitemap.xml
