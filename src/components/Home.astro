@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { t, langs, INSTAGRAM, ZONES, type Lang } from '../data/i18n';
+import { t, langs, INSTAGRAM, ZONES, PHOTOS, type Lang } from '../data/i18n';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const s = t[lang];
@@ -8,7 +8,7 @@ const path = langs.find((l) => l.code === lang)!.path;
 ---
 <Base lang={lang} title={s.title} description={s.description} path={path}>
   <header class="top wrap">
-    <a class="logo" href={path}>KrumbsTime <span>GDL</span></a>
+    <a class="logo" href={path}><img src="/img/logo-mark.svg" alt="" width="32" height="32" />KrumbsTime <span>GDL</span></a>
     <nav class="langs" aria-label="Language">
       {langs.map((l) => (
         <a href={l.path} hreflang={l.code} aria-current={l.code === lang ? 'page' : undefined}>{l.label}</a>
@@ -18,6 +18,8 @@ const path = langs.find((l) => l.code === lang)!.path;
 
   <main>
     <section class="hero wrap">
+      <img class="mark" src="/img/logo-mark.svg" alt="" width="96" height="96" />
+      <p class="slogan">{s.slogan}</p>
       <p class="badges">{s.badges.map((b) => <span>{b}</span>)}</p>
       <h1>KrumbsTime <span>GDL</span></h1>
       <p class="lead">{s.tagline}</p>
@@ -32,6 +34,16 @@ const path = langs.find((l) => l.code === lang)!.path;
         ))}
       </ul>
       <p class="note">{s.menuNote}</p>
+    </section>
+
+    <section class="wrap" id="galeria">
+      <h2>{s.galleryTitle}</h2>
+      <ul class="gallery">
+        {PHOTOS.map((p, i) => (
+          <li><figure><img src={`/img/${p}.jpg`} alt={s.gallery[i]} loading="lazy" decoding="async" width="640" height="640" /><figcaption>{s.gallery[i]}</figcaption></figure></li>
+        ))}
+      </ul>
+      <p class="note">{s.galleryNote}</p>
     </section>
 
     <section class="wrap card seasonal">

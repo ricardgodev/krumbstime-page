@@ -2,6 +2,8 @@ export const INSTAGRAM = 'https://www.instagram.com/krumbstime.gdl';
 
 export const ZONES = ['Zapopan Centro', 'Providencia', 'Chapalita', 'Paseos del Sol', 'Las Fuentes', 'La Calma', 'El Cerro del Tesoro'];
 
+export const PHOTOS = ['pan-de-muerto', 'tarta-vasca', 'pound-cake-lavanda', 'barra-coco', 'choux-corazon', 'rosca-sabores'];
+
 export type Lang = 'es' | 'en' | 'fr' | 'it';
 export const langs: { code: Lang; label: string; path: string }[] = [
   { code: 'es', label: 'ES', path: '/' },
@@ -20,11 +22,14 @@ type T = {
   zoneTitle: string; zone: string; pickup: string;
   payTitle: string; pay: string[];
   allergenTitle: string; allergen: string;
+  slogan: string; galleryTitle: string; galleryNote: string; gallery: string[];
   placeholder: string; footer: string; notFound: string; home: string;
 };
 
 export const t: Record<Lang, T> = {
   es: {
+    slogan: 'Tiempo de algo delicioso', galleryTitle: 'De nuestra cocina', galleryNote: 'Fotos reales de pedidos y especiales de temporada.',
+    gallery: ['Pan de muerto', 'Tarta vasca', 'Pound cake de lavanda', 'Barra de coco', 'Choux de corazón con chocolate', 'Rosca de Reyes en varios sabores'],
     title: 'KrumbsTime GDL — Repostería casera en Guadalajara',
     description: 'Rollos de canela, brownies, pay de manzana, strudel y pay de coco hechos en casa. Entrega a domicilio en Guadalajara y Zapopan.',
     tagline: 'Repostería casera, horneada con cariño y entregada a tu puerta en Guadalajara y Zapopan.',
@@ -50,6 +55,8 @@ export const t: Record<Lang, T> = {
     placeholder: 'Texto provisional', footer: 'Sitio por RKD Labs', notFound: 'Página no encontrada.', home: 'Volver al inicio',
   },
   en: {
+    slogan: 'Time for something delicious', galleryTitle: 'From our kitchen', galleryNote: 'Real photos of past orders and seasonal specials.',
+    gallery: ['Pan de muerto', 'Basque cheesecake', 'Lavender pound cake', 'Coconut shortcake bar', 'Chocolate heart choux', 'Rosca de Reyes in several flavours'],
     title: 'KrumbsTime GDL — Home-made bakery in Guadalajara',
     description: 'Home-made cinnamon rolls, brownies, apple pie, strudel and coconut pie. Delivered in Guadalajara and Zapopan.',
     tagline: 'Home-made baking, made with love and delivered to your door in Guadalajara and Zapopan.',
@@ -75,6 +82,8 @@ export const t: Record<Lang, T> = {
     placeholder: 'Placeholder text', footer: 'Site by RKD Labs', notFound: 'Page not found.', home: 'Back home',
   },
   fr: {
+    slogan: 'L’heure de quelque chose de délicieux', galleryTitle: 'De notre cuisine', galleryNote: 'Vraies photos de commandes et de spécialités de saison.',
+    gallery: ['Pan de muerto', 'Cheesecake basque', 'Cake à la lavande', 'Barre à la noix de coco', 'Chou cœur au chocolat', 'Rosca de Reyes en plusieurs saveurs'],
     title: 'KrumbsTime GDL — Pâtisserie maison à Guadalajara',
     description: 'Roulés à la cannelle, brownies, tarte aux pommes, strudel et tarte à la noix de coco faits maison. Livraison à Guadalajara et Zapopan.',
     tagline: 'Pâtisserie maison, faite avec amour et livrée chez vous à Guadalajara et Zapopan.',
@@ -100,6 +109,8 @@ export const t: Record<Lang, T> = {
     placeholder: 'Texte provisoire', footer: 'Site par RKD Labs', notFound: 'Page introuvable.', home: 'Retour à l’accueil',
   },
   it: {
+    slogan: 'È l’ora di qualcosa di delizioso', galleryTitle: 'Dalla nostra cucina', galleryNote: 'Foto reali di ordini e speciali di stagione.',
+    gallery: ['Pan de muerto', 'Cheesecake basca', 'Plumcake alla lavanda', 'Barretta al cocco', 'Bignè a cuore al cioccolato', 'Rosca de Reyes in vari gusti'],
     title: 'KrumbsTime GDL — Pasticceria fatta in casa a Guadalajara',
     description: 'Girelle alla cannella, brownie, torta di mele, strudel e torta al cocco fatti in casa. Consegna a Guadalajara e Zapopan.',
     tagline: 'Pasticceria fatta in casa, preparata con amore e consegnata a domicilio a Guadalajara e Zapopan.',
