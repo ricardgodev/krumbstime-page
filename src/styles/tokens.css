@@ -38,6 +38,7 @@
     --radius-md: 1rem;
     --radius-pill: 999px;
     --shadow-accent: 0 6px 18px rgb(181 88 43 / 0.25);
+    --shadow-soft: 0 10px 30px rgb(59 36 22 / 0.12);
     --width-container: 60rem;
     --width-narrow: 42rem;
 
@@ -54,6 +55,7 @@
     --color-border: var(--cream-300);
     --color-focus: var(--charcoal-900);
     --shadow-cta: var(--shadow-accent);
+    --shadow-menu: var(--shadow-soft);
     --font-body: var(--font-sans);
     --font-display-accent: var(--font-serif);
   }

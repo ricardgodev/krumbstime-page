@@ -8,11 +8,11 @@ export type { Copy, Lang };
 
 export const copy: Record<Lang, Copy> = { es, en, fr, it };
 
-export const langs: { code: Lang; label: string; path: string; locale: string }[] = [
-  { code: 'es', label: 'ES', path: '/', locale: 'es_MX' },
-  { code: 'en', label: 'EN', path: '/en/', locale: 'en_US' },
-  { code: 'fr', label: 'FR', path: '/fr/', locale: 'fr_FR' },
-  { code: 'it', label: 'IT', path: '/it/', locale: 'it_IT' },
+export const langs: { code: Lang; label: string; name: string; path: string; locale: string }[] = [
+  { code: 'es', label: 'ES', name: 'Español', path: '/', locale: 'es_MX' },
+  { code: 'en', label: 'EN', name: 'English', path: '/en/', locale: 'en_US' },
+  { code: 'fr', label: 'FR', name: 'Français', path: '/fr/', locale: 'fr_FR' },
+  { code: 'it', label: 'IT', name: 'Italiano', path: '/it/', locale: 'it_IT' },
 ];
 
 export const langOf = (code: Lang) => langs.find((l) => l.code === code)!;
